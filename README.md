@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Bashiru Faruq 👋</h1>
+<h1 align="center">Hi, I'm Bashiru Faruq </h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -10,7 +10,6 @@
 <h3 align="center">Android Developer | Mobile Application Developer</h3>
 
 <p align="center">
-  <strong>bashbuilds</strong><br/>
   <i>Building mobile solutions that solve real problems.</i>
 </p>
 
@@ -33,10 +32,10 @@ My hands-on experience spans native Android development using **Java and XML**, 
 
 I enjoy transforming ideas into practical digital solutions while continuously strengthening my understanding of application architecture, backend communication and software engineering best practices.
 
-- 🔭 Focused on native Android application development.
-- 🌱 Strengthening my knowledge of REST APIs and backend integration.
-- 💡 Interested in building practical, maintainable mobile solutions.
-- 🤝 Open to junior Android development roles, internships, freelance opportunities and collaborations.
+- Focused on native Android application development.
+- Strengthening my knowledge of REST APIs and backend integration.
+- Interested in building practical, maintainable mobile solutions.
+- Open to junior Android development roles, internships, freelance opportunities and collaborations.
 
 ---
 
